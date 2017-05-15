@@ -20,7 +20,7 @@ Welcome to the movie-night wiki!
 * Add UI indication when movie file does not exist and don't allow clicks
 * Add UI for deleting movies from database
 * Add UI for deleting entire database
-* Debounce search / Don't let UI freeze with large databases.
+* Make sure UI does not freeze with large databases (>1000 movies)
 
 ## Release 1.1.0
 * Add "My List" feature
