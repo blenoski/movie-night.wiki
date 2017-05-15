@@ -9,14 +9,14 @@ Welcome to the movie-night wiki!
     * ~~User can view details for a specific movie~~
     * ~~User can open movie file in finder / file explorer~~
     * ~~User can start movie playback in default player~~
-* Bugs/Enhancements/Perf
+* Bugs/Enhancements/Perf/Testing
    * Disable browsing during metadata import? Or fix issue where new movies get added to beginning of gallery instead of end?
    * Batch database updates sent to App / Do not let app freeze up when adding metadata to large libraries.
    * Only allow one open movie details panel at a time?
+   * Unit / Functional testing in place; all tests passing; 80% or greater coverage
 
 ## MVP Release 1.0.0
 * Server up and running with Firebase Hosting
-* Unit / Functional testing in place; all tests passing; 80% or greater coverage
 * Add UI indication when movie file does not exist and don't allow clicks
 * Add UI for deleting movies from database
 * Add UI for deleting entire database
