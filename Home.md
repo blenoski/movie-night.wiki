@@ -18,6 +18,7 @@ Welcome to the movie-night wiki!
 ## MVP Release 1.0.0
 * Add UI for deleting movies from database
 * Add UI for deleting entire database
+* Authentication?
 
 ## Release 1.1.0
 * Add "My List" feature
