@@ -14,6 +14,7 @@ Welcome to the movie-night wiki!
    * Only allow one open movie details panel at a time?
    * Unit / Functional testing in place; all tests passing; 90% or greater coverage
    * Handle error case where database can not be written to file
+   * Memoize filteredMovies using reselect library
 
 ## MVP Release 1.0.0
 * Add UI for deleting movies from database
