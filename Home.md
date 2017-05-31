@@ -11,15 +11,13 @@ Welcome to the movie-night wiki!
     * ~~User can start movie playback in default player~~
     * ~~API Server up and running with Firebase Hosting~~
 * Bugs/Enhancements/Perf/Testing
-   * Only allow one open movie details panel at a time?
-   * Unit / Functional testing in place; all tests passing; 90% or greater coverage
-   * Handle error case where database can not be written to file
-   * Memoize filteredMovies using reselect library
+   * ~~Unit testing in place; all tests passing; 90% or greater coverage~~
 
 ## MVP Release 1.0.0
 * Add UI for deleting movies from database
 * Add UI for deleting entire database
 * Authentication?
+* Handle error case where database can not be written to file
 
 ## Release 1.1.0
 * Add "My List" feature
